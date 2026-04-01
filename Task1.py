@@ -25,7 +25,9 @@ lines = []
 line_count = int(input("Введите число строк: "))
 for i in range(line_count):
     lines.append(input("Введите новую строку: "))
+    add_lines(file_name, lines)
+    lines = []
     print_file(file_name)
 
-add_lines(file_name, lines)
+
 

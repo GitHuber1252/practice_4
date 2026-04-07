@@ -11,7 +11,7 @@ if path.exists():
 else:
     print("Файл не найден. Будет создан новый файл.")
     with open(file_name, 'w', encoding='utf-8') as f:
-        f.write("Новый файл\n")  
+        f.write("\n")  
 
 def add_lines(file_name, lines):
     with open(file_name, 'a', encoding='utf-8') as f: 
